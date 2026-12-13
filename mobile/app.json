@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "StreakNote",
+    "slug": "streaknote",
+    "scheme": "streaknote",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "app.streaknote.mobile",
+      "usesAppleSignIn": true
+    },
+    "android": {
+      "package": "app.streaknote.mobile",
+      "allowBackup": false,
+      "versionCode": 2
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "sounds": [
+            "./chime.wav"
+          ]
+        }
+      ],
+      "expo-secure-store",
+      "expo-apple-authentication",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a profile picture.",
+          "microphonePermission": false,
+          "cameraPermission": false
+        }
+      ],
+      "./widget.cjs"
+    ],
+    "version": "1.1.0"
+  }
+}
